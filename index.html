@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>presentation</title>
+    <style>#box1{
+    background-color: rgb(38, 26, 82);
+    width: 1200px;
+    height: 600px;
+    border-radius: 15px;
+    margin: 15px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    font-size: 180px;
+    margin: 0;
+    color: white;
+}
+h3{
+    text-align: center;
+    font-size: 100px;
+    margin: 0;
+    color: white;
+}
+p{
+    font-size: 80px;
+}
+hr{
+    width: 100%;
+    height: 8px;
+    background-color:rgb(9, 3,63);
+    border: none;
+    margin-top: 8px;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+
+#box2{
+    margin: 0 auto 30px auto;
+    background-color: #eef2ff;
+    width: 1200px;
+    height: 600px;
+    border: 4px solid #0a1931;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+
+.title{
+    background-color: #0a1931;
+    color: white;
+    text-align: center;
+    font-size:52px;
+    font-weight:bold;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+ul{
+    font-size: 24px;
+    line-height: 2;
+    color: black;
+}
+hr{
+    width: 100%;
+   height: 8px;
+    background-color:rgb(9, 3,63);
+    border: none;
+    margin-top: 8px;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+#box3{
+    margin: 0 auto 30px auto;
+    background-color: #eef2ff;
+    width: 90%;
+    height: 2600px;
+    margin: 20px auto;
+    border: 4px solid #0a1931;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+.title{
+background-color: #0a1931;
+    color: white;
+    text-align: center;
+    font-size: 52px;
+    font-weight:bold;
+    padding: 12px;
+    border-radius: 10px;
+}
+hr{
+     width: 100%;
+   height: 8px;
+    background-color:rgb(9, 3,63);
+    border: none;
+    margin-top: 8px;
+}
+
+body{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-box: center;
+    min-height: 100vh;
+    background-color: white;
+}
+
+#box4{
+    background-color: #eef2ff;
+    width: 100%;
+    height: 800px;
+    margin: 20px auto;
+    border: 4px solid #0a1931;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+
+.title{
+    background-color: #0a1931;
+    color: white;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 12px;
+    border: radius 10px;
+}
+ul{
+    font-size: 24px;
+    line-height: 2;
+    color: black;
+}
+
+hr{
+width: 100%;
+   height: 8px;
+    background-color:rgb(9, 3,63);
+    border: none;
+    margin-top: 8px;
+
+}</style>
+</head>
+<body>
+<div id="box1">
+<h1>HTML</h1>
+<br>
+<h3>Forms</h3>
+<p>presented by Fatima</p>
+</div>
+<hr>
+<div id="box2">
+<div class="title">what is a form?</div>
+<ul>
+    <li>A form collects information from the user.</li>
+    <li>It is written inside the tag.</li>
+    <li>Used for login,sign up,search and contact.</li>
+    <li>action and method decide where and how data goes.</li>
+    <li>Get puts the data in the URL,so everyone can see it.</li>
+    <li>Example:used for search.</li>
+    <li>Post hide the data in the URL.</li>
+    <li>Example:used for login,sign up,password.</li>
+</ul>
+</div>
+<hr>
+<div id="box3">
+  <div class="title">Input types</div>
+    <div style="margin-top: 30px; font-size: 60px;">
+Text: <input type="text" placeholder="Enter your name" style="font-size: 30px; padding: 8px;">
+    </div>
+<hr>
+ <div style="margin-top: 30px; font-size: 60px;">
+password: <input type="password" placeholder="Enter your password" style="font-size: 30px; padding: 8px;">
+    </div>
+<hr>
+ <div style="margin-top: 30px; font-size: 60px;">
+    Textarea:<br>
+<textarea rows="5" cols="15" placeholder="add a comment..." style="font-size: 30px; padding:8px;"></textarea>
+ </div>
+<hr>
+
+<div style="margin-top: 30px; font-size: 60px;">
+Radio Button:(select only one option)<br>
+Gender: <br>
+<input type="radio" name="gender" value="male">
+<label for="male">male</label>
+<input type="radio" name="gender" value="female">
+<label for="feamle">female</label>
+    </div> 
+    <hr>
+<div style="margin-top: 30px; font-size: 60px;">
+checkbox: Which place do you like the most? (select multiple option)<br>
+ <input type="checkbox" name="checkbox" value="Shangla">
+ <label for="Shangla">Shangla</label>
+ <input type="checkbox" name="checkbox" value="Murree">
+ <label for="Murree">Murree</label>
+ <input type="checkbox" name="checkbox" value="Kashmir">
+ <label for="Kashmir">Kashmir</label>
+    </div>
+<hr>
+    <div style="margin-top: 30px; font-size: 60px;">
+Drop down list box: <br>
+ Select your favourite fruit.<br>
+<select style="font-size: 40px; padding: 8px;">
+<option value="Apple">Apple</option>
+<option value="Strawberry"selected>Strawberry</option>
+<option value="Peach">Peach</option>
+    </select> 
+    </div>
+<hr>
+
+    <div style="margin-top: 30px; font-size: 60px;">
+Multiple select Box: <br>
+Select your favourite food. <br>
+<select name="food" multiple style="font-size: 40px; padding: 8px;">
+<option value="Biryani">Biryani</option>
+<option value="Pizza">Pizza</option>
+<option value="Burger">Burger</option>
+<option value="Pasta">Pasta</option>
+</select>
+<hr>
+<div style="margin-top: 30px; font-size: 60px;">
+File input box: <br>
+<input type="file" style="font-size: 40px;">
+    <div style="margin-top: 30px; font-size: 60px;">
+<input type="submit" value="submit" style="font-size: 45px; padding:8px">
+</div>
+<br>
+<hr>
+<div style="margin-top: 30px; font-size: 60px;">
+Grouping form elements:
+<br>
+    <fieldset style="font-size: 40px; padding: 20px;">
+        <legend style="font-size: 50px; padding: 20px;">Contact information</legend>
+       Name: <input type="text" placeholder="Enter youre name" style="font-size: 20px; padding: 5px;"> <br> 
+       Email: <input type="text" placeholder="Enter youre email" style="font-size: 20px; padding: 5px;"> <br> 
+       Phone: <input type="text" placeholder="Enter your phone" style="font-size: 20px; padding: 5px;"> <br> 
+    </fieldset>
+    <br>
+</div>
+<hr>
+
+<div id="box4">
+<div class="title">HTML 5 Features</div>
+<div style="margin-top: 30px; font-size: 60px;"></div>
+<ul>
+    <li>Form validation: (validation means="to check") "Browser check that the user has entered his/her email or not." </li>
+    required:It stops the form from being submitted if the box is empty. <br>
+    <form action="">
+    <label for="Email">Email</label>
+    <input type="Email" name="Email" required="required"/>
+    <input type="submit" value="submit"/>
+    </form>
+    <li>Date input: (When we need a date from the user,we set the type attribute to date.)</li>
+<form action="">
+    <label for="username">Date:</label>
+    <input type="date" name="date">
+    <input type="submit" value="submit">
+   </form>
+    <li>Email and URL input:Email="For gmail" & URL:"For website link"( the email and URL input check that the format is correct or not.) <br>
+Example:Email : it check that the user has included"@" in their gmail or not. <br>
+URL: chect if the given data is a link or not.</li>
+    <li>Search input: (it is used to search something)</li>
+    <form action="">
+<input type="search" name="search">
+<input type="submit" value="search">
+    </form>
+    <li>placeholder: (shows a hint inside the box)</li>
+</ul>
+    </div>
+    <hr>
+    <br>
+</body>
+</html>
